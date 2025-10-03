@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Mi Libro con Audio por Página</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="book-container">
+        <div id="page-0" class="page active">
+            <h1>Guía para jugar: Cartas</h1>
+            <p>Haz clic para ver las instrucciones.</p>
+            <img src="img/postal4.png" alt="Imagen de portada del libro" class="page-image">
+        </div>
+
+        <div id="page-1" class="page">
+            <h2>Página 1: Capítulo 1</h2>
+            <p>Personaje: Guerrero principal 1</p>
+            <img src="img/postal1.png" alt="Ilustración del capítulo 1" class="page-image">
+        </div>
+
+        <div id="page-2" class="page">
+            <h2>Página 2: Capítulo 1</h2>
+            <p>Personaje: Mago principal 2</p>
+            <img src="img/postal2.png" alt="Ilustración del capítulo 1" class="page-image">
+        </div>
+
+        <div id="page-3" class="page">
+            <h2>Página 3: Capítulo 2</h2>
+            <p>Personaje: Tanque principal 3</p>
+            <img src="img/postal3.png" alt="Ilustración del capítulo 2" class="page-image">
+        </div>
+    </div>
+
+    <!-- Audio general y por página -->
+    <audio id="background-music" src="sonido/audio4.mp3" loop></audio>
+    <audio id="audio-page-1" src="sonido/audio1.mp3"></audio>
+    <audio id="audio-page-2" src="sonido/audio2.mp3"></audio>
+    <audio id="audio-page-3" src="sonido/audio3.mp3"></audio>
+    <!-- 🔊 Audio del clic de botones -->
+    <audio id="click-sound" src="sonido/click.mp3"></audio>
+
+    <!-- Navegación entre páginas -->
+    <div class="nav-buttons">
+        <button id="prev-page">Anterior</button>
+        <button id="next-page">Siguiente</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
